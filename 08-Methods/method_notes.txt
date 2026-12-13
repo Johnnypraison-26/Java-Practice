@@ -1,0 +1,60 @@
+method(function) :
+we use function to repeat a block of code , if we write block of code for some tasks and need to rewrite the block of same code again and again we can create a function with the block of code inside and every time we need it we can just call the function instead of manually rewriting same block of code
+
+in simple analogy : 
+              everytime you call your friend , he sends you notes to study
+
+
+Note :
+
+Where Methods Can and Cannot Go
+
+• Inside a Class (Correct): Methods are defined inside the curly braces { } of a class, at the same level as main. You can place them either above or below the main method—Java doesn't care about the order.
+but we can create method inside method but we cannot create method inside main method
+• Inside main or Another Method (Incorrect): Java does not allow nested methods. Defining a method inside main will cause a syntax error.
+function creation syntax :
+
+
+*** function is method in java , they are same but we call it "method" in java ***
+void function_name(){code}
+
+example : 
+
+void apple(){
+System.out.print("apple is red");
+}
+
+to call function , syntax :
+
+function_name() //static to static
+object_name.method_name() //non-static to static
+
+
+
+NOTE :
+1)object is only created if we call a non-static method from static method 
+2)we can directly call static method from a static method directly , no need to create object 
+
+example : 
+
+class Mobile{
+    void iphone(){
+        System.out.println("this is iphone");
+    }
+    void samsung(){
+        System.out.println("this is samsung");
+    }
+    static void oppo(){
+        System.out.println("this is oppo");
+    }
+    static void realme(){
+        System.out.println("this is realme");
+    }
+    public static void main(String[]args){
+        Mobile brand = new Mobile();
+        brand.iphone();
+        brand.samsung();
+        oppo();
+        realme();
+    }
+}
