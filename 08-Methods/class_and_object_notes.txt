@@ -1,0 +1,53 @@
+Object creation 
+
+syntax : 
+classname 0bjectname = new classname();
+
+
+example: 
+Scanner sc = new Scanner();
+
+
+Class :
+
+class is a blueprint ,  a class can have multiple objects , we use objects to access a class 
+
+example :
+
+public class Hotel {
+    int coffee = 20;
+    int tea = 10;
+
+    public static void main(String[] args) {
+        // Creating an object for a class
+        Hotel server1 = new Hotel();
+        System.out.println(server1.coffee);
+
+        Hotel server2 = new Hotel();
+        System.out.println(server2.tea);
+    }
+}
+
+
+Concept	Analogy
+Variable	Container that stores a value
+Class	Blueprint that describes something
+Object	Actual thing created using that blueprint
+
+example program :
+
+public class Laptop{
+        String brand ="";
+        int price =0;
+public static void main(String[]args){
+
+Laptop lap1 = new Laptop();
+lap1.brand="hp";
+lap1.price=43,000;
+
+Laptop lap2=new Laptop();
+lap2.brand="lenovo";
+lap2.price=60,000;
+}}
+
+we created to laptops as object lap1,lap2 using the template class Laptop
